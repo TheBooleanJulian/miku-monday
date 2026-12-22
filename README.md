@@ -44,7 +44,11 @@ Miku Monday Bot automatically posts a Hatsune Miku GIF at 12:00 AM GMT+8 (4:00 P
 
 ## Screenshots
 
-_Screenshots coming soon._ The repository includes the bot's signature GIF asset (`its-miku-monday.gif`), posted automatically to subscribed channels every Monday, and a status page under `public/status.html`.
+The Telegram chat itself is not shown here.
+
+![Landing page with the bot description, features and setup steps](docs/screenshots/landing.png)
+
+The repository includes the bot's signature GIF asset (`its-miku-monday.gif`), posted automatically to subscribed channels every Monday, and a status page under `public/status.html`.
 
 ## Quick Start
 
